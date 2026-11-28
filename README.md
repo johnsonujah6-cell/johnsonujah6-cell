@@ -8,7 +8,7 @@ I'm building my portfolio in public: every project is mapped in Excalidraw, buil
 
 | # | Project | Business area | What it does | Status |
 |---|---|---|---|---|
-| 1 | **DocFlow** | Finance / operations | Reads invoices, receipts and contracts, checks the data, and sends anything uncertain to a human | 🟡 Built, being documented |
+| 1 | **[DocFlow](https://github.com/johnsonujah6-cell/docflow-ai-document-agent)** | Finance / operations | Reads invoices, receipts and contracts, checks the data, and sends anything uncertain to a human | ✅ Built + tested 8/8, [code public](https://github.com/johnsonujah6-cell/docflow-ai-document-agent) |
 | 2 | **SupportDesk** | Customer support | AI support agent that answers from a business's own documents and hands off to a human | ⬜ Planned |
 | 3 | **LeadPilot** | Sales | Captures leads, scores them with reasons, drafts follow-ups a human approves | ⬜ Planned |
 | 4 | **CLINIC** | Healthcare admin | Drafts MRI insurance-approval requests; a staff member approves every one | 🟡 Blueprint, not tested yet |
